@@ -1,0 +1,18 @@
+current directory: /Users/sophiesorensen/weather_app/vendor/bundle/ruby/3.4.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+/Users/sophiesorensen/.rvm/rubies/ruby-3.4.5/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /Users/sophiesorensen/weather_app/vendor/bundle/ruby/3.4.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20250917-65110-dv6vmy sitelibdir\=./.gem.20250917-65110-dv6vmy clean
+
+current directory: /Users/sophiesorensen/weather_app/vendor/bundle/ruby/3.4.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20250917-65110-dv6vmy sitelibdir\=./.gem.20250917-65110-dv6vmy
+compiling websocket_mask.c
+linking shared-object websocket_mask.bundle
+
+current directory: /Users/sophiesorensen/weather_app/vendor/bundle/ruby/3.4.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20250917-65110-dv6vmy sitelibdir\=./.gem.20250917-65110-dv6vmy install
+/opt/homebrew/opt/coreutils/bin/ginstall -c -m 0755 websocket_mask.bundle ./.gem.20250917-65110-dv6vmy
+
+current directory: /Users/sophiesorensen/weather_app/vendor/bundle/ruby/3.4.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20250917-65110-dv6vmy sitelibdir\=./.gem.20250917-65110-dv6vmy clean

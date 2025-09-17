@@ -1,0 +1,22 @@
+current directory: /Users/sophiesorensen/weather_app/vendor/bundle/ruby/3.4.0/gems/bootsnap-1.18.6/ext/bootsnap
+/Users/sophiesorensen/.rvm/rubies/ruby-3.4.5/bin/ruby extconf.rb
+checking for fdatasync() in unistd.h... yes
+checking for whether -D_GNU_SOURCE is accepted as CPPFLAGS... yes
+checking for whether -O3 is accepted as CFLAGS... yes
+checking for whether -std=c99 is accepted as CFLAGS... yes
+creating Makefile
+
+current directory: /Users/sophiesorensen/weather_app/vendor/bundle/ruby/3.4.0/gems/bootsnap-1.18.6/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20250917-65110-xd2sp8 sitelibdir\=./.gem.20250917-65110-xd2sp8 clean
+
+current directory: /Users/sophiesorensen/weather_app/vendor/bundle/ruby/3.4.0/gems/bootsnap-1.18.6/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20250917-65110-xd2sp8 sitelibdir\=./.gem.20250917-65110-xd2sp8
+compiling bootsnap.c
+linking shared-object bootsnap/bootsnap.bundle
+
+current directory: /Users/sophiesorensen/weather_app/vendor/bundle/ruby/3.4.0/gems/bootsnap-1.18.6/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20250917-65110-xd2sp8 sitelibdir\=./.gem.20250917-65110-xd2sp8 install
+/opt/homebrew/opt/coreutils/bin/ginstall -c -m 0755 bootsnap.bundle ./.gem.20250917-65110-xd2sp8/bootsnap
+
+current directory: /Users/sophiesorensen/weather_app/vendor/bundle/ruby/3.4.0/gems/bootsnap-1.18.6/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20250917-65110-xd2sp8 sitelibdir\=./.gem.20250917-65110-xd2sp8 clean
